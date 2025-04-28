@@ -1,5 +1,7 @@
 = Dependencies
 
+Download https://github.com/OlafenwaMoses/ImageAI/releases/download/3.0.0-pretrained/yolov3.pt[yolov3.pt] to `models/` directory.
+
 == Windows 11
 
 * Python 3.12
