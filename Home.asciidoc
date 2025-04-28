@@ -1,0 +1,30 @@
+= Dependencies
+
+== Windows 11
+
+* Python 3.12
+* OpenCV - see `windows/` directory
+* Python modules:
++
+[source,sh]
+----
+pip3 install numpy==2.0.2
+pip3 install tensorflow==2.18.0
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+pip3 install imageai==3.0.3
+----
+
+== Jetson Linux 36.4.3
+
+* Python 3.10
+* OpenCV - see `linux/` directory
+* Python modules:
++
+[source,sh]
+----
+pip3 install numpy==1.26.4
+pip3 install tensorflow==2.18.0
+sudo apt remove python3-sympy 
+pip3 install torch torchvision torchaudio
+pip3 install imageai==3.0.3
+----
