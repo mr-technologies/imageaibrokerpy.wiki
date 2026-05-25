@@ -16,9 +16,9 @@ pip3 install torch torchvision torchaudio --index-url https://download.pytorch.o
 pip3 install imageai==3.0.3
 ----
 
-== Jetson Linux 36.4.3
+== Jetson Linux 36
 
-* Python 3.10
+* Python 3.10 (pre-installed as part of the base system)
 * OpenCV - see `linux/` directory
 * Python modules:
 +
@@ -29,4 +29,29 @@ pip3 install tensorflow==2.18.0
 sudo apt remove python3-sympy 
 pip3 install torch torchvision torchaudio
 pip3 install imageai==3.0.3
+----
+* To run:
++
+[source,sh]
+----
+PYTHONPATH=../../sdk/lib python3 imageaibroker.py
+----
+
+== Jetson Linux 38
+
+* Python 3.12 (pre-installed as part of the base system)
+* OpenCV - see `linux/` directory
+* Python modules:
++
+[source,sh]
+----
+sudo apt install python3-venv
+python3 -m venv --system-site-packages .
+./bin/pip3 install tensorflow torchvision imageai
+----
+* To run:
++
+[source,sh]
+----
+PYTHONPATH=../../sdk/lib ./bin/python3 imageaibroker.py
 ----
